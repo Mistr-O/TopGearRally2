@@ -1,0 +1,156 @@
+{
+    "graphics": {
+        "resolution": "WindowIntegerScale",
+        "resolutionMultiplier": 2.0,
+        "aspectRatio": "Original",
+        "antialiasing": "MSAA4X",
+        "filtering": "AntiAliasedPixelScaling",
+        "refreshRate": "Original",
+        "fullscreen": true,
+        "windowWidth": 1280,
+        "windowHeight": 960,
+        "display": 0,
+        "texturePacks": true,
+        "developerMode": false
+    },
+    "input": {
+        "deadzone": 0.15,
+        "players": [
+            {
+                "device": "auto",
+                "controller": -1
+            },
+            {
+                "device": "auto",
+                "controller": -1
+            },
+            {
+                "device": "auto",
+                "controller": -1
+            },
+            {
+                "device": "auto",
+                "controller": -1
+            }
+        ],
+        "controllerBindings": {
+            "A": [
+                "a",
+                "+righttrigger"
+            ],
+            "B": [
+                "b",
+                "+lefttrigger"
+            ],
+            "CDown": [
+                "x",
+                "+righty"
+            ],
+            "CLeft": [
+                "-rightx"
+            ],
+            "CRight": [
+                "+rightx"
+            ],
+            "CUp": [
+                "-righty",
+                "y"
+            ],
+            "DDown": [
+                "dpdown"
+            ],
+            "DLeft": [
+                "dpleft"
+            ],
+            "DRight": [
+                "dpright"
+            ],
+            "DUp": [
+                "dpup"
+            ],
+            "L": [
+                "leftstick"
+            ],
+            "R": [
+                "rightshoulder"
+            ],
+            "Start": [
+                "start"
+            ],
+            "Z": [
+                "leftshoulder"
+            ]
+        },
+        "keyboardBindings": {
+            "A": [
+                "W",
+                "Return"
+            ],
+            "B": [
+                "S",
+                "Left Shift"
+            ],
+            "CDown": [
+                "Space",
+                "Keypad 2"
+            ],
+            "CLeft": [
+                "Keypad 4"
+            ],
+            "CRight": [
+                "Keypad 6"
+            ],
+            "CUp": [
+                "Keypad 8"
+            ],
+            "DDown": [
+                "K"
+            ],
+            "DLeft": [
+                "J"
+            ],
+            "DRight": [
+                "L"
+            ],
+            "DUp": [
+                "I"
+            ],
+            "L": [
+                "Q"
+            ],
+            "R": [
+                "E"
+            ],
+            "Start": [
+                "P",
+                "Backspace"
+            ],
+            "StickDown": [
+                "Down"
+            ],
+            "StickLeft": [
+                "A",
+                "Left"
+            ],
+            "StickRight": [
+                "D",
+                "Right"
+            ],
+            "StickUp": [
+                "Up"
+            ],
+            "Z": [
+                "Z"
+            ]
+        }
+    },
+    "audio": {
+        "volume": 0.8
+    },
+    "netplay": {
+        "inputDelay": 2,
+        "port": 7777,
+        "address": ""
+    },
+    "cheats": []
+}
